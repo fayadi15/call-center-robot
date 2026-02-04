@@ -1,0 +1,28 @@
+# AI Ticket Bot - Dependencies
+# Install with: pip install -r requirements.txt
+
+# Web Framework
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-dotenv>=1.0.0
+
+# Data Validation
+pydantic>=2.5.0
+
+# Database
+aiosqlite>=0.19.0
+
+# AI/ML - Core (always installed)
+# Note: For Mock mode, these are not required to run
+
+# AI/ML - Hugging Face (only for LLM mode)
+# Uncomment these lines if you want to use real LLM mode
+# transformers>=4.36.0
+# torch>=2.1.0
+# accelerate>=0.25.0
+# sentencepiece>=0.1.99
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.23.0
+httpx>=0.26.0
